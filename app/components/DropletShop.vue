@@ -77,6 +77,11 @@
         <span v-if="isLoading">Processing Checkout...</span>
         <span v-else>Proceed to Checkout</span>
       </button>
+      <p class="mt-3 text-xs text-cyan-300/70">
+        One-time digital purchase. No recurring charges. Subject to
+        <a href="/terms/" class="underline text-cyan-200">Terms</a> and
+        <a href="/refund-policy/" class="underline text-cyan-200">Refund Policy</a>.
+      </p>
     </div>
   </div>
 </template>
